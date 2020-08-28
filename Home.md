@@ -3,10 +3,10 @@
 ## Developers Corner
 ### IoFileFilter
 Implemented definition callbacks:
-* `global_string_callback`: `const char *, OTF2_StringRef`
-* `global_io_regular_file_callback`: `OTF2_StringRef, OTF2_IoFileRef`
+* `global_string_callback`: `const char *, OTF2_StringRef -> map<OTF2_StringRef, std::string>`
+* `global_io_regular_file_callback`: `OTF2_StringRef, OTF2_IoFileRef -> set<OTF2_IoFileRef>`
 * `global_io_file_property_callback`: `OTF2_IoFileRef`
-* `global_io_handle_callback`: `OTF2_IoFileRef, OTF2_IoHandleRef`
+* `global_io_handle_callback`: `OTF2_IoFileRef, OTF2_IoHandleRef -> set<OTF2_IoHandleRef>`, check here parent!
 * `local_string_callback`: `const char *, OTF2_StringRef`
 * `local_io_regular_file_callback`: `OTF2_StringRef, OTF2_IoFileRef`
 * `local_io_file_property_callback`: `OTF2_IoFileRef`
